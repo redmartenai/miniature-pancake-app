@@ -47,6 +47,8 @@ dist-web/
 dist-native/
 
 # env files (keep the example)
-.env
-.env.*
 !.env.example
+
+# Logs (Expo dev servers, npm)
+*.log
+config.bat
